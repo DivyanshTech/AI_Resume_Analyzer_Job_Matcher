@@ -115,3 +115,14 @@ Build the frontend:
 Set-Location .\frontend
 npm run build
 ```
+## Author
+
+**Divyansh Lodha**  
+B.Tech IT (AI/ML) | Amity University Madhya Pradesh
+
+- GitHub: https://github.com/DivyanshTech
+- Project Repository: https://github.com/DivyanshTech/AI_Resume_Analyzer_Job_Matcher
+
+Developed as a personal project to explore resume analysis, NLP-based semantic matching, vector search, and full-stack application development.
+
+If you use, modify, or reference this project, please provide appropriate credit to the original repository.
