@@ -1,21 +1,39 @@
-# python
-venv/
+# Python
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
 
-# node
+# Node
 node_modules/
-dist/
 build/
+dist/
 
-# env & secrets
-.env
+# Local environment files (keep the shareable template)
+.env*
+*.env
+!.env.example
+!**/.env.example
+
+# Local databases and vector indexes
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+faiss_index*
+*.faiss
+
+# Uploaded resumes, evaluation samples, and generated temporary files
+uploads/
+backend/eval/sample_resumes/
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
 
 # OS
 .DS_Store
-
-# FAISS & DB (ignore heavy/unnecessary files)
-backend/faiss_index.bin
-backend/faiss_index_metadata.pkl
-backend/resume_matcher.db
+Thumbs.db
